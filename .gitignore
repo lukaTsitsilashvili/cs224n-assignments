@@ -1,0 +1,34 @@
+# editors and OS
+.idea/
+.vscode/
+.DS_Store
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# archives
+*.zip
+
+# datasets (download them from the course materials, see README.md)
+**/data/
+a2/utils/datasets/
+**/wiki.txt
+**/birth_*.tsv
+
+# training outputs and model weights
+**/results/
+**/saved_params_*.npy
+**/saved_state_*.pickle
+**/word_vectors.png
+a4/model.bin
+a4/model.bin.optim
+**/*.params
+**/*.predictions
+*.pt
+*.pth
+*.so
